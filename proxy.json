@@ -1,0 +1,14 @@
+{
+  "clash_core": "auto",
+  "clash_work_dir": "auto",
+  "clash_config_file": "auto",
+  "proxy_host": "127.0.0.1",
+  "proxy_port": 7890,
+  "api_port": 9090,
+  "api_secret": "",
+  "test_url": "https://www.google.com",
+  "test_timeout": 5,
+  "startup_timeout": 15,
+  "default_group": "GLOBAL",
+  "default_node": "auto"
+}
